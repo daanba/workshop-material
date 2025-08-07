@@ -128,3 +128,5 @@ workshop-material/
 ## Workshop recording
 
 This material was used to deliver Freddy AI Copilot for Developers Hands-on Lab on 7th March 2024. The recording for the workshop is available [here](https://freshworks.box.com/s/y559afhkxf02q8591js1da3yuw7938wl).
+
+
